@@ -1,4 +1,5 @@
 # 6-DOF Robotic Arm Simulator (Three.js + Vite)
+Interactive 3D robotic arm simulator with forward and inverse kinematics, collision-aware motion, joint controls, and a ball-pickup demo.
 
 ## Getting started
 
